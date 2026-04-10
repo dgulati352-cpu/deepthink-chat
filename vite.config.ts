@@ -7,6 +7,7 @@ export default defineConfig(({mode}) => {
   const env = loadEnv(mode, '.', ['VITE_', 'GEMINI_', 'CEREBRAS_', 'GROK_', 'NVIDIA_', 'OPENAI_']);
   
   return {
+    base: './',
     plugins: [react(), tailwindcss()],
     envPrefix: ['VITE_', 'GEMINI_', 'CEREBRAS_', 'GROK_', 'NVIDIA_', 'OPENAI_'],
     define: {
